@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+
+# Node
+node_modules/
+.next/
+out/
+
+# Env — never commit real credentials
+.env
+.env.*
+!.env.example
+*.local
+
+# Docker
+postgres_data/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & secrets
+*.log
+secrets/
+*.key
+*.pem
+*.crt
